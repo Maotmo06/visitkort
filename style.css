@@ -1,0 +1,27 @@
+body{
+    background-color:darkcyan;
+}
+#head_info{
+    background-color: cadetblue;
+    width: 60%;
+    margin-right: 20%;
+    margin-bottom: 5%;
+}
+#t1{
+    font-family:sans-serif;
+    font-size: 240%;
+}
+#t2{
+    font-size: 210%;
+}
+#t3{
+    font-size: 189%;
+}
+#pers_info{
+    background-color:cadetblue ;
+    width: 60%;
+}
+#t4{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 120%;
+}
